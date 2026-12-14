@@ -1,0 +1,19 @@
+# Config local de la sesión de Claude Code
+.claude/
+
+# Investigación interna / notas de research (no son parte del sitio)
+LEEME-PRIMERO.md
+PENDIENTE.md
+carta.md
+fuentes.md
+marca-y-diseno.md
+resenas-y-reputacion.md
+locales.json
+
+# Fotos originales sin procesar (pesadas, ya están optimizadas e incrustadas en index.html)
+assets/fuente-fotos/
+assets/descargar-assets.mjs
+
+# Sistema
+.DS_Store
+Thumbs.db
